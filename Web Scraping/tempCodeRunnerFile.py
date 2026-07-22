@@ -1,0 +1,1 @@
+C:\Users\TRANELL\GSE_DATA\gse_trading_data_latest.xlsx
